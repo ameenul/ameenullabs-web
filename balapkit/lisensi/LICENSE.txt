@@ -1,0 +1,58 @@
+BALAPKIT LICENCE (DIRECT PURCHASE)
+Version 1.0, 29 December 2026
+Seller: Ameenul Labs, https://ameenullabs.id
+
+This licence is for BalapKit bought directly from Ameenul Labs, for example
+through Lynk. Purchases on the Unity Asset Store use Unity's own licence.
+
+1. PERMISSION
+After payment you may use BalapKit worldwide with no time limit. This
+permission is not exclusive. Ameenul Labs keeps the copyright in BalapKit.
+
+2. YOU MAY
+- Make as many games or apps as you like, free or paid.
+- Change the scripts, cars, circuits, pictures and sounds for your game.
+- Release your game in any store. There is no revenue share.
+- Use BalapKit to make games for clients. The client receives the finished
+  game. A client who also needs the source project buys their own licence.
+- Install BalapKit on all computers that you use yourself.
+
+3. YOU MAY NOT
+- Sell, share or rent out BalapKit as an asset, a template or a source
+  project, whether original or changed.
+- Upload its files to a public place, such as a public repository.
+- Take apart the code of BalapKit.AI.dll, or use it outside games made with
+  BalapKit, except where the law allows it.
+- Claim that you made BalapKit.
+
+4. NUMBER OF USERS
+One purchase covers one person. In a team, each person who opens the BalapKit
+project in Unity needs one licence. Players of your game do not need one.
+
+5. THIRD-PARTY COMPONENTS
+Some parts of the package were made by others and keep their own licences.
+They are listed in "Third-Party Notices.txt". This licence does not reduce the
+rights those licences give you. While you use the included circuits, show the
+line "(c) OpenStreetMap contributors (ODbL)" in your game.
+
+6. UPDATES AND SUPPORT
+Updates and support are as described on the sales page when you bought it.
+
+7. REFUNDS
+Refunds are as described on the sales page when you bought it. Your legal
+rights as a consumer still apply. If you are refunded, this permission ends
+and you must delete your copies of BalapKit.
+
+8. LIABILITY
+BalapKit is provided as is. As far as the law allows, Ameenul Labs does not
+promise that it is free of errors, and its liability is limited to the price
+you paid.
+
+9. END OF THIS PERMISSION
+If you break section 3 and do not fix it within 14 days after being told, this
+permission ends. Stop using BalapKit and delete your copies.
+
+10. OTHER
+Indonesian law applies to this licence. If the Indonesian and English versions
+differ, the Indonesian version applies. BalapKit is not a product of Unity
+Technologies.

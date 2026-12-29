@@ -1,0 +1,62 @@
+LISENSI BALAPKIT (PEMBELIAN LANGSUNG)
+Versi 1.0, 29 Desember 2026
+Penjual: Ameenul Labs, https://ameenullabs.id
+
+Lisensi ini untuk BalapKit yang dibeli langsung dari Ameenul Labs, misalnya
+lewat Lynk. Pembelian di Unity Asset Store memakai lisensi dari Unity.
+
+1. IZIN
+Setelah membayar, Anda mendapat izin memakai BalapKit tanpa batas waktu dan
+di seluruh dunia. Izin ini tidak eksklusif. Hak cipta BalapKit tetap milik
+Ameenul Labs.
+
+2. YANG BOLEH
+- Membuat game atau aplikasi sebanyak yang Anda mau, gratis maupun dijual.
+- Mengubah skrip, mobil, sirkuit, gambar, dan suara sesuai kebutuhan game.
+- Merilis game itu di toko mana pun. Tidak ada bagi hasil.
+- Memakai BalapKit untuk mengerjakan game pesanan klien. Klien menerima game
+  jadinya. Kalau klien juga butuh proyek sumbernya, klien membeli lisensi
+  sendiri.
+- Memasang BalapKit di semua komputer yang Anda pakai sendiri.
+
+3. YANG TIDAK BOLEH
+- Menjual, membagikan, atau menyewakan BalapKit sebagai aset, template, atau
+  proyek sumber, baik asli maupun sudah diubah.
+- Mengunggah berkasnya ke tempat umum, misalnya repositori publik.
+- Membongkar kode BalapKit.AI.dll atau memakainya di luar game yang dibuat
+  dengan BalapKit, kecuali jika hukum mengizinkannya.
+- Mengaku sebagai pembuat BalapKit.
+
+4. JUMLAH PEMAKAI
+Satu pembelian berlaku untuk satu orang. Dalam tim, setiap orang yang membuka
+proyek BalapKit di Unity memerlukan satu lisensi. Pemain game Anda tidak
+memerlukan lisensi.
+
+5. KOMPONEN PIHAK KETIGA
+Sebagian isi paket dibuat pihak lain dan mengikuti lisensinya masing-masing.
+Daftarnya ada di "Third-Party Notices.txt". Lisensi ini tidak mengurangi hak
+yang Anda dapat dari lisensi tersebut. Selama memakai sirkuit bawaan,
+tampilkan tulisan "(c) OpenStreetMap contributors (ODbL)" di game Anda.
+
+6. PEMBARUAN DAN BANTUAN
+Pembaruan dan bantuan mengikuti keterangan di halaman penjualan saat Anda
+membeli.
+
+7. PENGEMBALIAN DANA
+Pengembalian dana mengikuti keterangan di halaman penjualan saat Anda membeli.
+Hak Anda sebagai konsumen menurut hukum tetap berlaku. Jika dana
+dikembalikan, izin ini berakhir dan salinan BalapKit harus dihapus.
+
+8. TANGGUNG JAWAB
+BalapKit diberikan sebagaimana adanya. Sejauh diizinkan hukum, Ameenul Labs
+tidak menjamin BalapKit bebas dari kesalahan, dan tanggung jawabnya paling
+banyak sebesar harga yang Anda bayar.
+
+9. BERAKHIRNYA IZIN
+Jika Anda melanggar bagian 3 dan tidak memperbaikinya dalam 14 hari setelah
+diberi tahu, izin ini berakhir. Hentikan pemakaian dan hapus salinannya.
+
+10. LAIN-LAIN
+Lisensi ini mengikuti hukum Indonesia. Jika versi Indonesia dan Inggris
+berbeda, yang berlaku adalah versi Indonesia. BalapKit bukan produk Unity
+Technologies.
