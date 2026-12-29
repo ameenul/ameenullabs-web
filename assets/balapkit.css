@@ -63,7 +63,7 @@ th{color:var(--tua);border-bottom:2px solid var(--tua)}
 .gb-spanduk::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(27,36,41,.75))}
 .gb-spanduk .lebar{z-index:1}
 .gb-kartu{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem 2rem;padding-top:clamp(2.5rem,5vw,4rem)}
-.gb-kartu figure{margin:0}
+.gb-kartu figure{margin:0}.gb-kartu .gb-lebar{grid-column:1/-1}
 .gb-kartu img{width:100%;aspect-ratio:20/9;object-fit:cover;object-position:top;border-radius:10px}
 .gb-kartu h3{font-size:1.65rem;margin-top:1rem}
 .gb-kartu p{margin-top:.35rem}
