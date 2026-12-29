@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BalapKit guide</title>
+<meta name="description" content="The BalapKit guide: installing, adding cars, making circuits and building your game. With videos.">
+<link rel="icon" href="../../../assets/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/style.css">
+<link rel="stylesheet" href="../../../assets/balapkit.css">
+</head>
+<body>
+<header><div class="lebar">
+<a class="merek" href="../../../index.html"><img src="../../../assets/ikon.svg" alt="" width="34" height="34">Ameenul Labs</a>
+<nav aria-label="Main menu"><a href="../../../balapkit/en/index.html">BalapKit</a><a href="../../../balapkit/en/guide/index.html" aria-current="page">Guide</a><a href="../../../balapkit/en/support/index.html">Support</a><span class="bahasa"><a href="../../../balapkit/panduan/index.html" lang="id" hreflang="id">Indonesia</a><b aria-current="true">English</b></span></nav>
+</div></header>
+<main>
+<div class="lebar buku"><div class="naskah kepala"><h1>BalapKit guide</h1><p>Start with one race. Finish with a racing game of your own.</p></div><nav class="daftar" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#start">What you get</a></li><li><a href="#install">Install</a></li><li><a href="#first">Your first race</a></li><li><a href="#car">Add your own car</a></li><li><a href="#circuit">Make your own circuit</a></li><li><a href="#catalog">Coins, prizes and adventure</a></li><li><a href="#text">Texts and languages</a></li><li><a href="#two">Two players and controls</a></li><li><a href="#look">Pictures, sounds and title</a></li><li><a href="#build">Make the finished game</a></li><li><a href="#module">Add your own module</a></li><li><a href="#code">For programmers</a></li><li><a href="#help">Problems and solutions</a></li><li><a href="#licence">Licences</a></li></ol></nav><article class="naskah"><section id="start"><h2>What you get</h2>
+<p>BalapKit is a complete racing game that you can change into your own game. You can do most of it without writing code: add cars, draw circuits, set prices and prizes, and translate the texts.</p>
+<ul><li><b>13 cars and 4 circuits</b>, ready to race</li><li><b>1 player, 2 players</b> (split screen, or face to face on one phone) and an <b>adventure</b> of 16 races</li><li><b>Computer drivers</b> with four levels: Easy, Medium, Hard and DDA, which adjusts itself to the player</li><li><b>Garage, coins, paint colours, player names and lap records</b>, saved automatically</li><li><b>Keyboard, gamepad and touch</b> controls; every button can be changed by the player</li><li><b>English and Indonesian</b>, and you can add more languages</li></ul>
+<figure><img src="../../../assets/panduan/A_g_petualangan.jpg" width="1280" height="720" loading="lazy" alt="The adventure: win races to open the next one and to win cars."><figcaption>The adventure: win races to open the next one and to win cars.</figcaption></figure>
+</section>
+<section id="install"><h2>Install</h2>
+<p>You need <b>Unity 6.3</b> (6000.3) or newer. The kit was made with 6000.3.9f1.</p>
+<ol><li>In Unity Hub choose <b>New project</b> and the template <b>Universal 3D</b>. A new, empty project is the safest start.</li><li>Open <b>Window &gt; Package Manager</b>, choose <b>My Assets</b>, find BalapKit, press <b>Download</b> and then <b>Import</b>.</li><li>If Unity asks to install packages or to restart, answer <b>Yes</b>.</li><li>Choose <b>Tools &gt; BalapKit &gt; Prepare Build Scenes</b>. This puts the menu and all circuits in the list of scenes.</li></ol>
+<h3>Check these settings</h3>
+<p>The template and the import normally set these for you. Look here if something is wrong, or if you use another project:</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Where</th><th scope="col">Value</th></tr></thead><tbody><tr><td>Package Manager</td><td>Universal RP, Input System, Splines, Unity UI</td></tr><tr><td>Project Settings &gt; Graphics and Quality</td><td>Render Pipeline Asset: <code>Assets/Settings/PC_RPAsset</code></td></tr><tr><td>Project Settings &gt; Player &gt; Other &gt; Active Input Handling</td><td>Input System Package (New)</td></tr><tr><td>Project Settings &gt; Player &gt; Other &gt; Color Space</td><td>Linear</td></tr></tbody></table></div>
+</section>
+<section id="first"><h2>Your first race</h2>
+<figure class="video"><video controls muted playsinline preload="none" width="1280" height="720" poster="../../../assets/video/balapkit-main-en.jpg" src="../../../assets/video/balapkit-main-en.mp4" aria-label="Your first race"></video><figcaption>Your first race</figcaption></figure>
+<ol><li>Choose <b>Tools &gt; BalapKit &gt; Open Main Menu</b>.</li><li>Press the <b>Play</b> button at the top of Unity.</li><li>Choose <b>1 Player</b>, then a car, then <b>Continue</b> and <b>Start race</b>.</li><li>Or choose <b>Adventure</b>: first the circuit on the road, then <b>1 Player</b> or <b>2 Players</b>, then the car.</li></ol>
+<figure><img src="../../../assets/panduan/A_g_race.jpg" width="1280" height="576" loading="lazy" alt="A race in the adventure, with the touch buttons shown."><figcaption>A race in the adventure, with the touch buttons shown.</figcaption></figure>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col"></th><th scope="col">Keyboard</th><th scope="col">Gamepad</th><th scope="col">Touch</th></tr></thead><tbody><tr><td>Gas</td><td>W or arrow up</td><td>RT / R2</td><td>right, outside</td></tr><tr><td>Brake</td><td>S, Space or arrow down</td><td>LT / L2</td><td>right, inside</td></tr><tr><td>Steer</td><td>A D or arrows</td><td>left stick</td><td>left side</td></tr><tr><td>Back to the track</td><td>R</td><td>Y / &#9651;</td><td>R</td></tr><tr><td>Pause</td><td>Esc</td><td>Start</td><td>II</td></tr></tbody></table></div>
+<p>Two more keys in a race: <b>Tab</b> shows or hides the standings, <b>J</b> shows arrows on the racing line. The player can turn every part of the screen on or off in <b>Pause &gt; Display</b>.</p>
+<p><b>Arcade</b> is easy and hardly needs the brake. In <b>Arcade Pro</b> you must brake before sharp corners.</p>
+</section>
+<section id="car"><h2>Add your own car</h2>
+<figure class="video"><video controls muted playsinline preload="none" width="1280" height="720" poster="../../../assets/video/balapkit-mobil-en.jpg" src="../../../assets/video/balapkit-mobil-en.mp4" aria-label="Adding a car"></video><figcaption>Adding a car</figcaption></figure>
+<div class="samping"><figure class="alat"><img src="../../../assets/panduan/mobil_en.png" width="690" height="1172" loading="lazy" alt="Add your own car"></figure><div><p>Choose <b>Tools &gt; BalapKit &gt; Add Car</b>. To practise, use <code>Assets/BalapKit/ThirdParty/<wbr>Kenney/CarKit/firetruck</code>, which is already in the kit.</p><ol><li>Drag your model (FBX or OBJ) into the <b>Project</b> window, then from there into the box <b>Model</b>.</li><li>Type the <b>name</b> for the menu and set the <b>length</b>. A normal car is about 4.2 m.</li><li>Set <b>Top speed</b> and <b>Grip</b>. 100% is the best car of your game.</li><li>Look at the picture. The <b>yellow arrow</b> must point to the front of the car. If not, change <b>Front of the model</b>.</li><li>Tick the colours that are <b>paint</b>. Only those change when the player picks another colour.</li><li>Press <b>Add to the game</b>. The car is now in the menu.</li></ol><p>The language of the tool is changed at the top right. Under <b>Speed and grip of all cars</b> you change the cars that are in the game already, and what 100% means.</p></div></div>
+<div class="samping"><figure class="alat"><img src="../../../assets/panduan/mobil_salah_en.png" width="690" height="650" loading="lazy" alt="If something is wrong, the tool says what it is and how to repair it."><figcaption>If something is wrong, the tool says what it is and how to repair it.</figcaption></figure><div><h3>What the model needs</h3><ul><li>A body and <b>4 separate wheels</b>. Good names are <code>wheel_front_left</code>, <code>wheel_front_right</code>, <code>wheel_rear_left</code> and <code>wheel_rear_right</code>.</li><li>Other names? Open <b>Parts of the model</b> and say for each part whether it is body or wheel.</li><li>A licence that allows you to use the model in your game.</li></ul></div></div>
+<div class="ringkas">Your car is saved in <code>Assets/MyGame/Cars</code>. To remove it from the menu, open the Menu Catalog (<a href="#catalog">Coins, prizes and adventure</a>) and delete it from <b>Cars</b>.</div>
+</section>
+<section id="circuit"><h2>Make your own circuit</h2>
+<figure class="video"><video controls muted playsinline preload="none" width="1280" height="720" poster="../../../assets/video/balapkit-sirkuit-en.jpg" src="../../../assets/video/balapkit-sirkuit-en.mp4" aria-label="Making a circuit"></video><figcaption>Making a circuit</figcaption></figure>
+<div class="samping"><figure class="alat"><img src="../../../assets/panduan/sirkuit_baru_en.png" width="720" height="278" loading="lazy" alt="Make your own circuit"></figure><div><h3>1. Start with a shape</h3><p>Choose <b>Tools &gt; BalapKit &gt; New Circuit</b>. Type a name, choose a shape and press <b>Make a draft</b>. <b>Random</b> gives a new shape every time.</p></div></div>
+<h3>2. Change the line</h3>
+<p>Click a point on the road and drag it. The road, the racing line (yellow) and the start places (green) follow at once. Press <b>Look from above</b> when you lose the circuit.</p>
+<figure><img src="../../../assets/panduan/sirkuit_titik.jpg" width="1280" height="806" loading="lazy" alt="Make your own circuit"></figure>
+<div class="samping"><figure class="alat"><img src="../../../assets/panduan/sirkuit_ubah_en.png" width="720" height="724" loading="lazy" alt="Make your own circuit"></figure><div><h3>3. Start line</h3><p><b>Start on the longest straight</b> is almost always right. <b>Reverse direction</b> turns the race around.</p><h3>4. Check and build</h3><p>Red messages must be solved first. Press <b>Show</b> beside a message to see the place. Common ones: a corner that is too sharp, or a road that crosses itself.</p><p>Then press <b>Build the circuit</b>. In less than a minute the kit makes the road, kerbs, fences, stands, trees, the map and an aerial photo for the adventure, and adds the circuit to the menu.</p></div></div>
+<div class="samping"><figure class="alat"><img src="../../../assets/panduan/sirkuit_hard_en.png" width="720" height="256" loading="lazy" alt="Make your own circuit"></figure><div><h3>5. Find the fastest Hard (if you like)</h3><p>Every circuit has its own fastest line. Press <b>This circuit</b>: computer cars drive it for about a minute and the best result is saved for Hard and DDA. Easy and Medium stay the same.</p><p>The result is only advice. Type other numbers, or go back with the buttons below. After a new car or another grip you decide yourself whether to search again.</p></div></div>
+<figure><img src="../../../assets/panduan/h_balap_en.jpg" width="1280" height="576" loading="lazy" alt="The fire truck of the previous chapter on a circuit made with this tool."><figcaption>The fire truck of the previous chapter on a circuit made with this tool.</figcaption></figure>
+<div class="ringkas">To change the circuit later, open its <b>draft</b> at the bottom of the same window and build again. Building again makes the finished scene new, so things you placed in it by hand are lost. Roads are flat: hills and bridges are not possible.</div>
+</section>
+<section id="catalog"><h2>Coins, prizes and adventure</h2>
+<div class="samping"><figure class="alat"><img src="../../../assets/panduan/katalog.png" width="735" height="1072" loading="lazy" alt="Coins, prizes and adventure"></figure><div><p>Almost all numbers of the game are in one file: <code>Assets/BalapKit/Menu/Data/<wbr>MenuCatalog</code>. Click it and change it in the <b>Inspector</b>. Hold the mouse still on a name to read what it does.</p><div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Part</th><th scope="col">What you set</th></tr></thead><tbody><tr><td>Cars, Circuits</td><td>order and names in the menu</td></tr><tr><td>Upgrades</td><td>garage and coins on or off</td></tr><tr><td>Start Coins</td><td>coins of a new player</td></tr><tr><td>Coins Per Km</td><td>coins for the winner</td></tr><tr><td>Prices</td><td>price of each upgrade level</td></tr><tr><td>Engine, Brakes, Tyres</td><td>gain per level; 0.06 is 6%</td></tr><tr><td>Paints</td><td>paint colours</td></tr><tr><td>Fonts</td><td>font of the texts and the big numbers</td></tr></tbody></table></div></div></div>
+<h3>The adventure</h3>
+<p>Under <b>Adventure &gt; Series</b> you find the four series with four races each. A series can have as many races as you like; the road in the menu grows with it. For each race:</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Field</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td>Id</td><td>name under which the result is saved; do not change it after players have your game</td></tr><tr><td>Circuit</td><td>scene of the circuit; copy it from the list <b>Circuits</b></td></tr><tr><td>Laps, Opponents</td><td>length of the race and number of computer drivers (1 to 7)</td></tr><tr><td>Strength</td><td>0 = slow opponents, 1 = fast opponents</td></tr><tr><td>Goal</td><td>place needed to open the next race</td></tr><tr><td>Coins, Car</td><td>prize for the first win; a prize car stays locked in the adventure until then</td></tr></tbody></table></div>
+<div class="ringkas">The picture of the circuit is <b>Circuits &gt; Photo</b>. Changed the scenery? Choose <b>Tools &gt; BalapKit &gt; Advanced &gt; Renew Circuit Photos</b>. No adventure? Empty the list <b>Series</b> and the button disappears from the menu.</div>
+</section>
+<section id="text"><h2>Texts and languages</h2>
+<p>All texts of the game are in <code>Assets/BalapKit/Menu/Resources/Texts.csv</code>. Open it with Excel, Google Sheets or a text editor.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Key</th><th scope="col">English</th><th scope="col">Indonesia</th></tr></thead><tbody><tr><td>Start race</td><td>Start race</td><td>Mulai balapan</td></tr><tr><td>{0} coins</td><td>{0} coins</td><td>{0} koin</td></tr><tr><td>Taksi</td><td>Taxi</td><td>Taksi</td></tr></tbody></table></div>
+<ul><li><b>Change a text:</b> edit the column of the language. Never change the column <b>Key</b>.</li><li><b>Add a language:</b> write its name in the first row of a new column and fill in the texts below. A cell left empty shows the key.</li><li><b>Remove a language:</b> delete its column. With one language the button in the menu disappears.</li><li>Keep <code>{0}</code> and <code>{1}</code>: the game puts numbers and names there. <code>\n</code> starts a new line.</li><li>Save as <b>CSV UTF-8</b>, so that letters such as é and ü stay right.</li></ul>
+<p>A new player gets the language of the device. The player changes it at the top corner of every menu, also during a race (Pause).</p>
+<div class="ringkas">The names of your own cars and circuits need no row. Add one only when the name must differ per language.</div>
+</section>
+<section id="two"><h2>Two players and controls</h2>
+<figure><img src="../../../assets/panduan/A_g_cara.jpg" width="1280" height="576" loading="lazy" alt="Two players and controls"></figure>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Mode</th><th scope="col">What you need</th><th scope="col">How it works</th></tr></thead><tbody><tr><td>Touch Screen Mode</td><td>1 phone or tablet</td><td>face to face, P2 upside down; the pause menu turns to the player who pressed it</td></tr><tr><td>Controller Mode</td><td>1 keyboard, or 1 keyboard and 1 controller, or 2 controllers</td><td>each player presses a button to join and chooses a car; then the screen is split left and right or top and bottom</td></tr></tbody></table></div>
+<p>A device without a touch screen skips this page and goes straight to choosing cars. When a device is missing, the game says what to connect.</p>
+<figure><img src="../../../assets/panduan/A_g_dua_mobil.jpg" width="1280" height="576" loading="lazy" alt="Both players choose at the same time. Behind the button Garage each has their own upgrades; the coins are shared."><figcaption>Both players choose at the same time. Behind the button Garage each has their own upgrades; the coins are shared.</figcaption></figure>
+<figure><img src="../../../assets/panduan/A_g_dua_garasi.jpg" width="1280" height="576" loading="lazy" alt="Two garages, one amount of coins."><figcaption>Two garages, one amount of coins.</figcaption></figure>
+<p>In <b>Controls</b> the player changes the keys, the size of the touch buttons and the steering: buttons, slide or tilt.</p>
+</section>
+<section id="look"><h2>Pictures, sounds and title</h2>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">To change</th><th scope="col">File</th></tr></thead><tbody><tr><td>Billboards along the road (2 columns, 4 rows)</td><td>BalapKit/Toon/Textures/Billboards.png</td></tr><tr><td>Sounds of engine, tyres, brakes, crash, crowd</td><td>BalapKit/Menu/Resources/Sounds</td></tr><tr><td>Pictures in the menu</td><td>BalapKit/Menu/Resources/Icons</td></tr><tr><td>Title "BALAPKIT" in the menu</td><td>the word "BALAPKIT" in BalapKit/Menu/Runtime/MainMenu.cs</td></tr></tbody></table></div>
+<p>Put your file in place of the old one with <b>the same name</b> and the same kind, and Unity uses it at once. Keep a copy of the old file.</p>
+</section>
+<section id="build"><h2>Make the finished game</h2>
+<ol><li>Choose <b>Tools &gt; BalapKit &gt; Prepare Build Scenes</b>.</li><li>Open <b>Edit &gt; Project Settings &gt; Player</b>. Fill in your <b>Company Name</b>, <b>Product Name</b>, <b>Version</b> and icon.</li><li>Open <b>File &gt; Build Profiles</b>, choose the platform, press <b>Switch Platform</b> and then <b>Build</b>.</li></ol>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Platform</th><th scope="col">Notes</th></tr></thead><tbody><tr><td>Windows</td><td>The result is a folder. Give the whole folder to the player, not only the .exe.</td></tr><tr><td>Web</td><td>Needs a web server or a site such as itch.io; opening index.html from the disk does not work. If your site shows an error about <code>.gz</code> or <code>.br</code>, turn on <b>Player &gt; Publishing Settings &gt; Decompression Fallback</b>.</td></tr><tr><td>Android</td><td>Set your own <b>Package Name</b> (for example com.yourname.racing) under <b>Other Settings</b>. Google Play wants an <b>App Bundle</b> signed with your own key. Keep that key safe.</td></tr><tr><td>iOS, Mac</td><td>You need a Mac with Xcode. For the face to face mode, allow <b>Portrait</b> under <b>Resolution and Presentation</b>. These two have not been tested by the maker.</td></tr></tbody></table></div>
+<h3>Test quickly</h3>
+<p><b>Tools &gt; BalapKit &gt; Saved Game</b> gives 1000 coins, finishes the next adventure race, or erases the saved game, in the editor only.</p>
+</section>
+<section id="module"><h2>Add your own module</h2>
+<p>Want an avatar, a shop, a daily prize or another kind of driving? One question decides how: <b>does it touch the menu or the race of this kit?</b></p>
+<ul><li><b>No</b> (a story scene, your own mini game, a login page): build it any way you like. There are no rules.</li><li><b>Yes:</b> make an <b>add-on</b>. It is a prefab with one script of yours. The code of the kit stays as it is.</li></ul>
+<h3>How it works</h3>
+<ol><li>Make a script that inherits from <code>AddOn</code> and fill in only the parts you need.</li><li>Put it on an empty object and drag that object into the <b>Project</b> window, for example into <code>Assets/MyGame</code>. Now it is a prefab.</li><li>Open the Menu Catalog (<a href="#catalog">Coins, prizes and adventure</a>) and drag the prefab into the list <b>Add Ons</b>.</li><li>Press Play. To remove the module, delete it from the list.</li></ol>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">What you want</th><th scope="col">Fill in</th></tr></thead><tbody><tr><td>A button and a page of your own in the menu</td><td><code>MenuTitle</code>, <code>BuildPage</code></td></tr><tr><td>A car that is faster, brakes better or turns differently</td><td><code>TuneCar</code></td></tr><tr><td>Something on the car: avatar, flag, effect</td><td><code>CarReady</code></td></tr><tr><td>Something in every race: a timer, items on the road</td><td><code>RaceReady</code></td></tr><tr><td>Your own prize at the finish</td><td><code>PlayerFinished</code></td></tr><tr><td>Remember a choice for each player</td><td><code>GameSave.SetNumber</code>, <code>GameSave.SetText</code></td></tr></tbody></table></div>
+<div class="ringkas"><code>TuneCar</code> gets a copy of the settings, only for the players. The opponents and your files do not change. Keep changes small, around 5%, or the levels Easy, Medium and Hard no longer fit.</div>
+<h3>Example: an avatar that changes the race</h3>
+<p>Save this as <code>AvatarAddOn.cs</code>. In the Inspector, put your models in <b>Avatars</b> and one number for each in <b>Extra Speed</b>.</p>
+<figure><img src="../../../assets/panduan/A_g_addon.jpg" width="1280" height="576" loading="lazy" alt="The page of the example. Its button is on the start page of the menu."><figcaption>The page of the example. Its button is on the start page of the menu.</figcaption></figure>
+<pre tabindex="0"><code>using BalapKit;
+using BalapKit.Menu;
+using UnityEngine;
+
+public class AvatarAddOn : AddOn
+{
+    public GameObject[] avatars;                       // your models, with their feet at 0,0,0
+    public Vector3 seat = new Vector3(0f, 1.2f, 0f);   // where it stands on the car
+    public float[] extraSpeed = { 0f, 0.03f };         // 0.03 = 3% faster; one per avatar
+
+    public override string MenuTitle =&gt; &quot;Avatar&quot;;
+
+    public override void BuildPage(RectTransform page)
+    {
+        for (int i = 0; i &lt; 2; i++)                    // a row for P1 and a row for P2
+        {
+            int player = i;
+            OptionRow.Create(page, &quot;P&quot; + (player + 1), 150 + i * 94, 800, avatars.Length,
+                GameSave.GetNumber(player, &quot;avatar&quot;), n =&gt; Lang.T(avatars[n].name),
+                n =&gt; GameSave.SetNumber(player, &quot;avatar&quot;, n));
+        }
+    }
+
+    // Affects the race: the car drives differently.
+    public override void TuneCar(int player, CarProfile profile) =&gt;
+        profile.topSpeed *= 1f + extraSpeed[Chosen(player)];
+
+    // Only looks: the avatar sits on the car.
+    public override void CarReady(int player, Car car)
+    {
+        var a = Instantiate(avatars[Chosen(player)], car.transform);
+        a.transform.localPosition = seat;
+        foreach (var c in a.GetComponentsInChildren&lt;Collider&gt;()) Destroy(c);
+    }
+
+    public override void PlayerFinished(int player, int place)
+    {
+        if (place == 1) GameSave.AddCoins(50);         // a prize of your own
+    }
+
+    int Chosen(int player) =&gt;
+        Mathf.Clamp(GameSave.GetNumber(player, &quot;avatar&quot;), 0, avatars.Length - 1);
+}</code></pre>
+<h3>Replace a part of the kit</h3>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Part</th><th scope="col">How</th></tr></thead><tbody><tr><td>The garage</td><td>Turn off <b>Upgrades</b> in the Menu Catalog and make your own with an add-on: a page plus <code>TuneCar</code>.</td></tr><tr><td>The whole menu</td><td>Make your own scene that sets <code>RaceSettings</code> and calls <code>StartRace()</code>, as in the next chapter. Write the path of that scene in <b>Menu Scene Path</b> of the Menu Catalog, so that a race returns to it.</td></tr><tr><td>The look of the menu</td><td>Colours and shapes of all pages are in one file, <code>BalapKit/Menu/Runtime/MenuUI.cs</code>.</td></tr></tbody></table></div>
+</section>
+<section id="code"><h2>For programmers</h2>
+<p>This chapter is optional. The source code has comments in English and Indonesian.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Folder in Assets/BalapKit</th><th scope="col">Contents</th></tr></thead><tbody><tr><td>Core</td><td>cars, physics, circuits, race rules, HUD</td></tr><tr><td>Core/Plugins</td><td>the computer drivers, as a closed library (BalapKit.AI.dll) without source code; its settings can be changed in the Inspector and from code</td></tr><tr><td>Menu</td><td>menu, saved game, adventure, two players, touch, sound</td></tr><tr><td>Wizard</td><td>the tools Add Car and New Circuit</td></tr><tr><td>Toon</td><td>the cartoon look: shaders and scenery</td></tr><tr><td>Assets/MyGame</td><td>what the tools make for you</td></tr></tbody></table></div>
+<h3>Start a race and listen to it</h3>
+<pre tabindex="0"><code>using BalapKit;
+using BalapKit.Menu;
+using UnityEngine;
+
+public class MyRace : MonoBehaviour
+{
+    public MenuCatalog catalog;   // Assets/BalapKit/Menu/Data/MenuCatalog
+
+    public void Go()
+    {
+        RaceSettings.Catalog = catalog;
+        RaceSettings.Players = 1;
+        RaceSettings.Cars[0] = 2;        // place in the list Cars, 0 = first
+        RaceSettings.Circuit = 0;
+        RaceSettings.Laps = 3;
+        RaceSettings.Opponents = 5;
+        RaceSettings.Mode = AIMode.Hard;
+        RaceSettings.Physics = PhysicsMode.ArcadePro;
+        RaceSettings.StartRace();
+    }
+}
+
+// Its own file, MyPrize.cs. Put it on an object in a circuit scene.
+public class MyPrize : MonoBehaviour
+{
+    void Start() =&gt; RaceTracker.Instance.CarFinished += car =&gt;
+        Debug.Log(car.name + &quot; finished, best lap &quot; + car.BestLapTime);
+}</code></pre>
+<h3>Useful classes</h3>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Class</th><th scope="col">For</th></tr></thead><tbody><tr><td>Car</td><td>speed, <code>SetControls(gas, brake, steer)</code>, <code>Car.Active</code> lists all cars</td></tr><tr><td>RaceTracker, RaceProgress</td><td>standings, laps, times, events</td></tr><tr><td>CarProfile</td><td>speed, grip, brakes and steering of a car; an asset in <code>BalapKit/Core/Profiles</code>. Races from the menu use the speed and grip that you set in Add Car</td></tr><tr><td>GameSave</td><td>coins, upgrades of each player, names, records, and your own values</td></tr><tr><td>Lang</td><td><code>Lang.T("Back")</code> gives the text in the language of the player</td></tr></tbody></table></div>
+<p>More physics models, made of parts you can switch, are under <b>Tools &gt; BalapKit &gt; Advanced</b>. The menu does not offer them; choose one with <code>RaceSettings.Physics</code>.</p>
+</section>
+<section id="help"><h2>Problems and solutions</h2>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Problem</th><th scope="col">Solution</th></tr></thead><tbody><tr><td>Everything is pink</td><td>The project does not use URP. Set the Render Pipeline Asset (<a href="#install">Install</a>).</td></tr><tr><td>Red errors about InputSystem or Splines</td><td>Install both in the Package Manager.</td></tr><tr><td>The keys do nothing</td><td>Click in the Game window first. Then check Active Input Handling (<a href="#install">Install</a>).</td></tr><tr><td>The race does not start in the finished game</td><td>The circuit is not in the build. Choose Prepare Build Scenes and build again.</td></tr><tr><td>My car drives backwards or sideways</td><td>Add it again with another <b>Front of the model</b> and the same name.</td></tr><tr><td>The wheels do not turn</td><td>The wheels are part of the body. Separate them in Blender (Edit Mode, select a wheel, press P).</td></tr><tr><td>No touch buttons</td><td>They appear when the screen is touched. A device without a touch screen has none. See Controls &gt; On-screen buttons.</td></tr><tr><td>A keyboard on the phone is not found</td><td>Press one of its keys. A phone only reports it after that.</td></tr></tbody></table></div>
+</section>
+<section id="licence"><h2>Licences</h2>
+<p>The cars, scenery, fonts and sounds in the kit may be used in a commercial game; you do not have to name their makers. There is one exception:</p>
+<div class="ringkas">The shapes of the four circuits come from <b>OpenStreetMap</b> (ODbL). Keep the line "© OpenStreetMap contributors (ODbL)" in your game while you use them. It is already on the page Race Setup. Circuits you make yourself do not need it.</div>
+<p>The full list is in <code>Assets/BalapKit/Third-Party Notices.txt</code>.</p>
+</section></article></div>
+</main>
+<footer><div class="lebar">
+<span class="redup">© 2026 Ameenul Labs</span>
+<span><a href="../../../balapkit/en/privacy/index.html">Privacy</a></span>
+<span id="kontak">Contact: email coming soon</span>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+@font-face{font-family:"Red Hat Display";src:url(RedHatDisplay.ttf);font-weight:300 900;font-display:swap}
+@font-face{font-family:"Red Hat Text";src:url(RedHatText.ttf);font-weight:300 700;font-display:swap}
+:root{color-scheme:light;--ungu:#57496d;--tua:#352b46;--muda:#ddd6e6;--hijau:#c0d8ca;--hijau-tua:#2a4235;--latar:#f4f3f6;--teks:#2f2a38;--redup:#5f586b;--garis:#d5d0dc}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--latar);color:var(--teks);font:400 1.0625rem/1.65 "Red Hat Text",system-ui,sans-serif}
+.lebar{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.4rem,6.2vw,4.4rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.55rem,3.2vw,2.1rem);font-weight:750;letter-spacing:-.015em}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:.75rem 0 0;max-width:62ch}
+a{color:var(--ungu);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--ungu);outline-offset:3px;border-radius:8px}
+img{max-width:100%;height:auto;display:block}
+header{padding:1.25rem 0}
+header .lebar,footer .lebar{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between}
+.merek{display:flex;align-items:center;gap:.7rem;min-height:44px;font:750 1.15rem "Red Hat Display",sans-serif;color:var(--tua);text-decoration:none}
+.merek img{width:34px}
+nav{display:flex;flex-wrap:wrap;gap:0 1.4rem}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px}
+.redup{color:var(--redup)}
+.pembuka{padding:clamp(2.5rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.pembuka p{font-size:1.2rem}
+.tombol{display:inline-flex;align-items:center;min-height:50px;margin-top:1.6rem;padding:.6rem 1.6rem;border-radius:24px;background:var(--hijau);color:var(--hijau-tua);font-weight:700;text-decoration:none}
+.tombol:hover{background:#d5e4db}
+.garis{display:inline-flex;align-items:center;min-height:50px;margin-top:1.6rem;padding:.6rem 1.6rem;border-radius:24px;border:1.5px solid var(--ungu);color:var(--ungu);font-weight:700;text-decoration:none}
+.garis:hover{background:var(--muda)}
+.panel{background:var(--tua);color:#f4f3f6;border-radius:28px;padding:clamp(1.6rem,5vw,3.5rem);display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center;overflow:hidden}
+.panel p{color:#d9d3e2}
+.panel .layar{justify-self:center;margin-bottom:calc(-1*clamp(1.6rem,5vw,3.5rem) - 120px)}
+.layar{width:min(270px,100%);border-radius:28px;border:7px solid #1f1a29;background:#1f1a29}
+.layar img{border-radius:21px;width:100%}
+.dua{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;padding:clamp(2.5rem,6vw,4.5rem) 0}
+.dua>*{border-top:2px solid var(--tua);padding-top:1.1rem}
+.galeri{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.galeri figure{margin:0;display:grid;justify-items:center;align-content:start}
+.galeri figcaption{margin-top:.9rem;text-align:center;max-width:28ch}
+.bagian{padding:clamp(2.5rem,6vw,4.5rem) 0 0}
+.fitur{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem;margin-top:1.4rem}
+.fitur div{border-top:1px solid var(--garis);padding:1.2rem 0}
+.fitur p{margin-top:.3rem}
+.naskah{max-width:760px;padding-bottom:2rem}
+.naskah h1{font-size:clamp(2rem,5vw,3rem)}
+.naskah h2{font-size:1.4rem;margin-top:2.6rem}
+.naskah li{margin-top:.5rem;max-width:62ch}
+.naskah ul{padding-left:1.3rem;margin:.6rem 0 0}
+.ringkas{background:#fff;border:1px solid var(--garis);border-radius:20px;padding:1.3rem 1.6rem;margin-top:1.8rem}
+.foto{width:100%;border-radius:20px}
+.unggulan{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem;align-items:center}
+.satu{grid-template-columns:1fr}
+.cuplikan{display:grid;align-items:end;grid-template-columns:repeat(2,1fr);gap:2.2rem 2rem}
+.cuplikan figure{margin:0}
+.cuplikan figcaption{margin-top:.7rem}
+.isi-dulu{background:#ffe08a;color:#3b2f00;padding:.1rem .4rem;border-radius:6px;font-weight:700}
+footer{margin-top:clamp(3rem,7vw,5rem);border-top:1px solid var(--garis);padding:1.4rem 0 2rem}
+@media(max-width:760px){.panel,.dua,.fitur,.galeri,.unggulan,.cuplikan{grid-template-columns:1fr}.galeri{gap:2.8rem}}

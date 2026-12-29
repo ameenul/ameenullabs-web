@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panduan BalapKit</title>
+<meta name="description" content="Panduan BalapKit: memasang, menambah mobil, membuat sirkuit, sampai membuat game jadi. Dengan video.">
+<link rel="icon" href="../../assets/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/balapkit.css">
+</head>
+<body>
+<header><div class="lebar">
+<a class="merek" href="../../index.html"><img src="../../assets/ikon.svg" alt="" width="34" height="34">Ameenul Labs</a>
+<nav aria-label="Menu utama"><a href="../../balapkit/index.html">BalapKit</a><a href="../../balapkit/panduan/index.html" aria-current="page">Panduan</a><a href="../../balapkit/dukungan/index.html">Dukungan</a><span class="bahasa"><b aria-current="true">Indonesia</b><a href="../../balapkit/en/guide/index.html" lang="en" hreflang="en">English</a></span></nav>
+</div></header>
+<main>
+<div class="lebar buku"><div class="naskah kepala"><h1>Panduan BalapKit</h1><p>Mulai dari satu race, selesainya udah punya game balap sendiri.</p></div><nav class="daftar" aria-label="Isi panduan"><h2>Isi panduan</h2><ol><li><a href="#start">Isi kit ini</a></li><li><a href="#install">Pemasangan</a></li><li><a href="#first">Balapan pertama</a></li><li><a href="#car">Menambah mobil sendiri</a></li><li><a href="#circuit">Membuat sirkuit sendiri</a></li><li><a href="#catalog">Koin, hadiah, dan petualangan</a></li><li><a href="#text">Teks dan bahasa</a></li><li><a href="#two">Dua pemain dan kontrol</a></li><li><a href="#look">Gambar, suara, dan judul</a></li><li><a href="#build">Membuat game jadi</a></li><li><a href="#module">Menambah modul sendiri</a></li><li><a href="#code">Untuk programmer</a></li><li><a href="#help">Masalah dan solusinya</a></li><li><a href="#licence">Lisensi</a></li></ol></nav><article class="naskah"><section id="start"><h2>Isi kit ini</h2>
+<p>BalapKit adalah game balap yang sudah jadi dan bisa Anda ubah menjadi game sendiri. Sebagian besar bisa dilakukan tanpa menulis kode: menambah mobil, menggambar sirkuit, mengatur harga dan hadiah, dan menerjemahkan teksnya.</p>
+<ul><li><b>13 mobil dan 4 sirkuit</b>, siap main</li><li><b>1 pemain, 2 pemain</b> (layar dibagi, atau berhadapan di satu HP) dan <b>petualangan</b> berisi 16 balapan</li><li><b>Lawan komputer</b> dengan empat tingkat: Easy, Medium, Hard, dan DDA yang menyesuaikan diri dengan pemain</li><li><b>Garasi, koin, warna cat, nama pemain, dan rekor lap</b>, tersimpan otomatis</li><li>Kontrol <b>keyboard, stik, dan sentuh</b>; semua tombol bisa diubah oleh pemain</li><li><b>Bahasa Inggris dan Indonesia</b>, dan bisa ditambah bahasa lain</li></ul>
+<figure><img src="../../assets/panduan/W_g_petualangan.jpg" width="1280" height="720" loading="lazy" alt="Petualangan: menangkan balapan untuk membuka balapan berikutnya dan mendapat mobil."><figcaption>Petualangan: menangkan balapan untuk membuka balapan berikutnya dan mendapat mobil.</figcaption></figure>
+</section>
+<section id="install"><h2>Pemasangan</h2>
+<p>Anda perlu <b>Unity 6.3</b> (6000.3) atau lebih baru. Kit ini dibuat dengan 6000.3.9f1.</p>
+<ol><li>Di Unity Hub pilih <b>New project</b> dan template <b>Universal 3D</b>. Proyek baru yang kosong adalah awal yang paling aman.</li><li>Buka <b>Window &gt; Package Manager</b>, pilih <b>My Assets</b>, cari BalapKit, tekan <b>Download</b> lalu <b>Import</b>.</li><li>Kalau Unity bertanya soal memasang paket atau memulai ulang, jawab <b>Yes</b>.</li><li>Pilih <b>Tools &gt; BalapKit &gt; Prepare Build Scenes</b>. Ini memasukkan menu dan semua sirkuit ke daftar scene.</li></ol>
+<h3>Periksa setelan ini</h3>
+<p>Biasanya sudah diatur oleh template dan proses import. Lihat di sini kalau ada yang salah, atau kalau Anda memakai proyek lain:</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Di mana</th><th scope="col">Isi</th></tr></thead><tbody><tr><td>Package Manager</td><td>Universal RP, Input System, Splines, Unity UI</td></tr><tr><td>Project Settings &gt; Graphics dan Quality</td><td>Render Pipeline Asset: <code>Assets/Settings/PC_RPAsset</code></td></tr><tr><td>Project Settings &gt; Player &gt; Other &gt; Active Input Handling</td><td>Input System Package (New)</td></tr><tr><td>Project Settings &gt; Player &gt; Other &gt; Color Space</td><td>Linear</td></tr></tbody></table></div>
+</section>
+<section id="first"><h2>Balapan pertama</h2>
+<figure class="video"><video controls muted playsinline preload="none" width="1280" height="720" poster="../../assets/video/balapkit-main-id.jpg" src="../../assets/video/balapkit-main-id.mp4" aria-label="Balapan pertama"></video><figcaption>Balapan pertama</figcaption></figure>
+<ol><li>Pilih <b>Tools &gt; BalapKit &gt; Open Main Menu</b>.</li><li>Tekan tombol <b>Play</b> di atas jendela Unity.</li><li>Pilih <b>1 Pemain</b>, lalu mobil, lalu <b>Lanjut</b> dan <b>Mulai balapan</b>.</li><li>Atau pilih <b>Petualangan</b>: sirkuitnya dulu di peta, lalu <b>1 Pemain</b> atau <b>2 Pemain</b>, lalu mobilnya.</li></ol>
+<figure><img src="../../assets/panduan/W_g_race.jpg" width="1280" height="576" loading="lazy" alt="Balapan di petualangan, dengan tombol sentuh ditampilkan."><figcaption>Balapan di petualangan, dengan tombol sentuh ditampilkan.</figcaption></figure>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col"></th><th scope="col">Keyboard</th><th scope="col">Stik</th><th scope="col">Sentuh</th></tr></thead><tbody><tr><td>Gas</td><td>W atau panah atas</td><td>RT / R2</td><td>kanan, tepi</td></tr><tr><td>Rem</td><td>S, Spasi, atau panah bawah</td><td>LT / L2</td><td>kanan, dalam</td></tr><tr><td>Belok</td><td>A D atau panah</td><td>stik kiri</td><td>sisi kiri</td></tr><tr><td>Kembali ke lintasan</td><td>R</td><td>Y / &#9651;</td><td>R</td></tr><tr><td>Jeda</td><td>Esc</td><td>Start</td><td>II</td></tr></tbody></table></div>
+<p>Dua tombol lain saat balapan: <b>Tab</b> menampilkan atau menyembunyikan urutan, <b>J</b> menampilkan panah di jalur balap. Pemain bisa menyalakan atau mematikan tiap bagian layar di <b>Jeda &gt; Display</b>.</p>
+<p><b>Arcade</b> mudah dan hampir tidak perlu rem. Di <b>Arcade Pro</b> Anda harus mengerem sebelum tikungan tajam.</p>
+</section>
+<section id="car"><h2>Menambah mobil sendiri</h2>
+<figure class="video"><video controls muted playsinline preload="none" width="1280" height="720" poster="../../assets/video/balapkit-mobil-id.jpg" src="../../assets/video/balapkit-mobil-id.mp4" aria-label="Menambah mobil"></video><figcaption>Menambah mobil</figcaption></figure>
+<div class="samping"><figure class="alat"><img src="../../assets/panduan/mobil_id.png" width="690" height="1172" loading="lazy" alt="Menambah mobil sendiri"></figure><div><p>Pilih <b>Tools &gt; BalapKit &gt; Add Car</b>. Untuk latihan, pakai <code>Assets/BalapKit/ThirdParty/<wbr>Kenney/CarKit/firetruck</code> yang sudah ada di kit.</p><ol><li>Seret model Anda (FBX atau OBJ) ke jendela <b>Project</b>, lalu dari sana ke kotak <b>Model</b>.</li><li>Tulis <b>nama</b> untuk menu dan atur <b>panjangnya</b>. Mobil biasa sekitar 4,2 m.</li><li>Atur <b>Kecepatan puncak</b> dan <b>Grip</b>. 100% adalah mobil terbaik di game Anda.</li><li>Lihat gambarnya. <b>Panah kuning</b> harus mengarah ke depan mobil. Kalau tidak, ubah <b>Arah depan model</b>.</li><li>Centang warna yang termasuk <b>cat</b>. Hanya itu yang berubah saat pemain memilih warna lain.</li><li>Tekan <b>Tambahkan ke game</b>. Mobilnya langsung ada di menu.</li></ol><p>Bahasa alatnya diganti di kanan atas. Di <b>Kecepatan dan grip semua mobil</b> Anda mengubah mobil yang sudah ada, dan arti 100%.</p></div></div>
+<div class="samping"><figure class="alat"><img src="../../assets/panduan/mobil_salah_id.png" width="690" height="650" loading="lazy" alt="Kalau ada yang salah, alatnya memberi tahu apa masalahnya dan cara memperbaikinya."><figcaption>Kalau ada yang salah, alatnya memberi tahu apa masalahnya dan cara memperbaikinya.</figcaption></figure><div><h3>Syarat modelnya</h3><ul><li>Bodi dan <b>4 roda yang terpisah</b>. Nama yang baik: <code>wheel_front_left</code>, <code>wheel_front_right</code>, <code>wheel_rear_left</code>, dan <code>wheel_rear_right</code>.</li><li>Namanya lain? Buka <b>Bagian model</b> dan tentukan tiap bagian itu bodi atau roda.</li><li>Lisensi yang mengizinkan model itu dipakai di game Anda.</li></ul></div></div>
+<div class="ringkas">Mobil Anda disimpan di <code>Assets/MyGame/Cars</code>. Untuk mengeluarkannya dari menu, buka Menu Catalog (<a href="#catalog">Koin, hadiah, dan petualangan</a>) lalu hapus dari <b>Cars</b>.</div>
+</section>
+<section id="circuit"><h2>Membuat sirkuit sendiri</h2>
+<figure class="video"><video controls muted playsinline preload="none" width="1280" height="720" poster="../../assets/video/balapkit-sirkuit-id.jpg" src="../../assets/video/balapkit-sirkuit-id.mp4" aria-label="Membuat sirkuit"></video><figcaption>Membuat sirkuit</figcaption></figure>
+<div class="samping"><figure class="alat"><img src="../../assets/panduan/sirkuit_baru_id.png" width="720" height="278" loading="lazy" alt="Membuat sirkuit sendiri"></figure><div><h3>1. Mulai dari satu bentuk</h3><p>Pilih <b>Tools &gt; BalapKit &gt; New Circuit</b>. Tulis nama, pilih bentuk, lalu tekan <b>Buat draf</b>. <b>Acak</b> memberi bentuk baru setiap kali.</p></div></div>
+<h3>2. Ubah garisnya</h3>
+<p>Klik satu titik di jalan lalu geser. Jalan, garis balap (kuning), dan tempat start (hijau) langsung ikut. Tekan <b>Lihat dari atas</b> kalau sirkuitnya hilang dari pandangan.</p>
+<figure><img src="../../assets/panduan/sirkuit_titik.jpg" width="1280" height="806" loading="lazy" alt="Membuat sirkuit sendiri"></figure>
+<div class="samping"><figure class="alat"><img src="../../assets/panduan/sirkuit_ubah_id.png" width="720" height="724" loading="lazy" alt="Membuat sirkuit sendiri"></figure><div><h3>3. Garis start</h3><p><b>Start di lurusan terpanjang</b> hampir selalu tepat. <b>Balik arah</b> membalik arah balapan.</p><h3>4. Periksa dan bangun</h3><p>Pesan merah harus dibereskan dulu. Tekan <b>Lihat</b> di samping pesannya untuk melihat tempatnya. Yang sering: tikungan terlalu tajam, atau jalan bersilangan.</p><p>Lalu tekan <b>Bangun sirkuit</b>. Kurang dari semenit kit membuat jalan, kerb, pagar, tribun, pohon, peta, dan foto udara untuk petualangan, lalu menambahkan sirkuitnya ke menu.</p></div></div>
+<div class="samping"><figure class="alat"><img src="../../assets/panduan/sirkuit_hard_id.png" width="720" height="256" loading="lazy" alt="Membuat sirkuit sendiri"></figure><div><h3>5. Cari Hard tercepat (boleh dilewati)</h3><p>Tiap sirkuit punya garis tercepat sendiri. Tekan <b>Sirkuit ini</b>: mobil komputer mencobanya sekitar satu menit dan hasil terbaik disimpan untuk Hard dan DDA. Easy dan Medium tetap sama.</p><p>Hasilnya hanya saran. Ketik angka lain, atau kembalikan dengan tombol di bawahnya. Sesudah ada mobil baru atau grip diubah, Anda sendiri yang menentukan perlu mencari lagi atau tidak.</p></div></div>
+<figure><img src="../../assets/panduan/h_balap_id.jpg" width="1280" height="576" loading="lazy" alt="Mobil pemadam dari bab sebelumnya di sirkuit buatan alat ini."><figcaption>Mobil pemadam dari bab sebelumnya di sirkuit buatan alat ini.</figcaption></figure>
+<div class="ringkas">Untuk mengubah sirkuitnya nanti, buka <b>drafnya</b> di bagian bawah jendela yang sama lalu bangun ulang. Membangun ulang membuat scene jadinya dari awal, jadi benda yang Anda taruh sendiri di sana hilang. Jalannya datar: tanjakan dan jembatan belum bisa.</div>
+</section>
+<section id="catalog"><h2>Koin, hadiah, dan petualangan</h2>
+<div class="samping"><figure class="alat"><img src="../../assets/panduan/katalog.png" width="735" height="1072" loading="lazy" alt="Koin, hadiah, dan petualangan"></figure><div><p>Hampir semua angka di game ada di satu berkas: <code>Assets/BalapKit/Menu/Data/<wbr>MenuCatalog</code>. Klik berkas itu lalu ubah di <b>Inspector</b>. Diamkan mouse di atas sebuah nama untuk membaca gunanya.</p><div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Bagian</th><th scope="col">Yang diatur</th></tr></thead><tbody><tr><td>Cars, Circuits</td><td>urutan dan nama di menu</td></tr><tr><td>Upgrades</td><td>garasi dan koin nyala atau mati</td></tr><tr><td>Start Coins</td><td>koin pemain baru</td></tr><tr><td>Coins Per Km</td><td>koin untuk juara</td></tr><tr><td>Prices</td><td>harga tiap tingkat upgrade</td></tr><tr><td>Engine, Brakes, Tyres</td><td>tambahan per tingkat; 0,06 = 6%</td></tr><tr><td>Paints</td><td>warna cat</td></tr><tr><td>Fonts</td><td>font teks dan angka besar</td></tr></tbody></table></div></div></div>
+<h3>Petualangan</h3>
+<p>Di <b>Adventure &gt; Series</b> ada empat seri dengan masing-masing empat balapan. Satu seri boleh berisi berapa saja balapan; jalannya di menu ikut memanjang. Untuk tiap balapan:</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Isian</th><th scope="col">Arti</th></tr></thead><tbody><tr><td>Id</td><td>nama untuk menyimpan hasil; jangan diubah setelah game Anda dimainkan orang</td></tr><tr><td>Circuit</td><td>scene sirkuitnya; salin dari daftar <b>Circuits</b></td></tr><tr><td>Laps, Opponents</td><td>panjang balapan dan jumlah lawan komputer (1 sampai 7)</td></tr><tr><td>Strength</td><td>0 = lawan pelan, 1 = lawan cepat</td></tr><tr><td>Goal</td><td>posisi yang diperlukan untuk membuka balapan berikutnya</td></tr><tr><td>Coins, Car</td><td>hadiah saat pertama berhasil; mobil hadiah terkunci di petualangan sampai saat itu</td></tr></tbody></table></div>
+<div class="ringkas">Gambar sirkuitnya ada di <b>Circuits &gt; Photo</b>. Pemandangannya diubah? Pilih <b>Tools &gt; BalapKit &gt; Advanced &gt; Renew Circuit Photos</b>. Tidak perlu petualangan? Kosongkan daftar <b>Series</b>, dan tombolnya hilang dari menu.</div>
+</section>
+<section id="text"><h2>Teks dan bahasa</h2>
+<p>Semua teks game ada di <code>Assets/BalapKit/Menu/Resources/Texts.csv</code>. Buka dengan Excel, Google Sheets, atau editor teks.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Key</th><th scope="col">English</th><th scope="col">Indonesia</th></tr></thead><tbody><tr><td>Start race</td><td>Start race</td><td>Mulai balapan</td></tr><tr><td>{0} coins</td><td>{0} coins</td><td>{0} koin</td></tr><tr><td>Taksi</td><td>Taxi</td><td>Taksi</td></tr></tbody></table></div>
+<ul><li><b>Mengubah teks:</b> ubah di kolom bahasanya. Jangan pernah mengubah kolom <b>Key</b>.</li><li><b>Menambah bahasa:</b> tulis namanya di baris pertama kolom baru, lalu isi teks di bawahnya. Sel yang kosong menampilkan kuncinya.</li><li><b>Menghapus bahasa:</b> hapus kolomnya. Kalau tinggal satu bahasa, tombolnya hilang dari menu.</li><li>Biarkan <code>{0}</code> dan <code>{1}</code>: di situ game menaruh angka dan nama. <code>\n</code> memulai baris baru.</li><li>Simpan sebagai <b>CSV UTF-8</b>, supaya huruf seperti é dan ü tetap benar.</li></ul>
+<p>Pemain baru mendapat bahasa sesuai perangkatnya. Pemain menggantinya di pojok atas semua menu, juga saat balapan (Jeda).</p>
+<div class="ringkas">Nama mobil dan sirkuit Anda sendiri tidak perlu baris. Tambahkan hanya kalau namanya harus beda di tiap bahasa.</div>
+</section>
+<section id="two"><h2>Dua pemain dan kontrol</h2>
+<figure><img src="../../assets/panduan/W_g_cara.jpg" width="1280" height="576" loading="lazy" alt="Dua pemain dan kontrol"></figure>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Mode</th><th scope="col">Yang diperlukan</th><th scope="col">Cara kerjanya</th></tr></thead><tbody><tr><td>Mode Layar Sentuh</td><td>1 HP atau tablet</td><td>berhadapan, P2 dibalik; menu jeda menghadap ke pemain yang menekannya</td></tr><tr><td>Mode Controller</td><td>1 keyboard, atau 1 keyboard dan 1 controller, atau 2 controller</td><td>tiap pemain menekan tombol untuk ikut lalu memilih mobil; setelah itu layar dibagi kiri-kanan atau atas-bawah</td></tr></tbody></table></div>
+<p>Perangkat tanpa layar sentuh melewati halaman ini dan langsung memilih mobil. Kalau alatnya kurang, game memberi tahu apa yang harus dipasang.</p>
+<figure><img src="../../assets/panduan/W_g_dua_mobil.jpg" width="1280" height="576" loading="lazy" alt="Kedua pemain memilih bersamaan. Di balik tombol Garasi masing-masing punya upgrade sendiri; koinnya bareng."><figcaption>Kedua pemain memilih bersamaan. Di balik tombol Garasi masing-masing punya upgrade sendiri; koinnya bareng.</figcaption></figure>
+<figure><img src="../../assets/panduan/W_g_dua_garasi.jpg" width="1280" height="576" loading="lazy" alt="Dua garasi, satu jumlah koin."><figcaption>Dua garasi, satu jumlah koin.</figcaption></figure>
+<p>Di <b>Kontrol</b> pemain mengubah tombol keyboard dan stik, ukuran tombol sentuh, dan cara setir: tombol, geser, atau memiringkan HP.</p>
+</section>
+<section id="look"><h2>Gambar, suara, dan judul</h2>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Yang diubah</th><th scope="col">Berkas</th></tr></thead><tbody><tr><td>Papan iklan di pinggir jalan (2 kolom, 4 baris)</td><td>BalapKit/Toon/Textures/Billboards.png</td></tr><tr><td>Suara mesin, ban, rem, tabrakan, penonton</td><td>BalapKit/Menu/Resources/Sounds</td></tr><tr><td>Gambar di menu</td><td>BalapKit/Menu/Resources/Icons</td></tr><tr><td>Judul "BALAPKIT" di menu</td><td>kata "BALAPKIT" di BalapKit/Menu/Runtime/MainMenu.cs</td></tr></tbody></table></div>
+<p>Ganti berkas lama dengan berkas Anda yang <b>namanya sama</b> dan jenisnya sama, dan Unity langsung memakainya. Simpan salinan berkas lamanya.</p>
+</section>
+<section id="build"><h2>Membuat game jadi</h2>
+<ol><li>Pilih <b>Tools &gt; BalapKit &gt; Prepare Build Scenes</b>.</li><li>Buka <b>Edit &gt; Project Settings &gt; Player</b>. Isi <b>Company Name</b>, <b>Product Name</b>, <b>Version</b>, dan ikon Anda.</li><li>Buka <b>File &gt; Build Profiles</b>, pilih platformnya, tekan <b>Switch Platform</b>, lalu <b>Build</b>.</li></ol>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Platform</th><th scope="col">Catatan</th></tr></thead><tbody><tr><td>Windows</td><td>Hasilnya satu folder. Berikan seluruh foldernya ke pemain, bukan .exe saja.</td></tr><tr><td>Web</td><td>Perlu server web atau situs seperti itch.io; membuka index.html langsung dari disk tidak bisa. Kalau situsnya menampilkan error soal <code>.gz</code> atau <code>.br</code>, nyalakan <b>Player &gt; Publishing Settings &gt; Decompression Fallback</b>.</td></tr><tr><td>Android</td><td>Isi <b>Package Name</b> Anda sendiri (misalnya com.namaanda.balap) di <b>Other Settings</b>. Google Play meminta <b>App Bundle</b> yang ditandatangani dengan kunci Anda. Simpan kuncinya baik-baik.</td></tr><tr><td>iOS, Mac</td><td>Perlu Mac dengan Xcode. Untuk mode berhadapan, izinkan <b>Portrait</b> di <b>Resolution and Presentation</b>. Dua platform ini belum diuji oleh pembuatnya.</td></tr></tbody></table></div>
+<h3>Menguji dengan cepat</h3>
+<p><b>Tools &gt; BalapKit &gt; Saved Game</b> memberi 1000 koin, menyelesaikan balapan petualangan berikutnya, atau menghapus simpanan, hanya di editor.</p>
+</section>
+<section id="module"><h2>Menambah modul sendiri</h2>
+<p>Ingin avatar, toko, hadiah harian, atau rasa mengemudi lain? Satu pertanyaan menentukan caranya: <b>apakah modul itu menyentuh menu atau balapan kit ini?</b></p>
+<ul><li><b>Tidak</b> (adegan cerita, mini game sendiri, halaman login): buat sesuka Anda. Tidak ada aturannya.</li><li><b>Ya:</b> buat <b>add-on</b>, yaitu prefab berisi satu skrip milik Anda. Kode kit tidak perlu diubah.</li></ul>
+<h3>Caranya</h3>
+<ol><li>Buat skrip yang mewarisi <code>AddOn</code>, dan isi hanya bagian yang diperlukan.</li><li>Pasang di objek kosong, lalu seret objek itu ke jendela <b>Project</b>, misalnya ke <code>Assets/MyGame</code>. Sekarang jadi prefab.</li><li>Buka Menu Catalog (<a href="#catalog">Koin, hadiah, dan petualangan</a>) dan seret prefab itu ke daftar <b>Add Ons</b>.</li><li>Tekan Play. Untuk melepas modulnya, hapus dari daftar.</li></ol>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Yang diinginkan</th><th scope="col">Yang diisi</th></tr></thead><tbody><tr><td>Tombol dan halaman sendiri di menu</td><td><code>MenuTitle</code>, <code>BuildPage</code></td></tr><tr><td>Mobil lebih cepat, rem lebih kuat, atau belok berbeda</td><td><code>TuneCar</code></td></tr><tr><td>Sesuatu di mobil: avatar, bendera, efek</td><td><code>CarReady</code></td></tr><tr><td>Sesuatu di tiap balapan: penghitung waktu, barang di jalan</td><td><code>RaceReady</code></td></tr><tr><td>Hadiah sendiri saat finis</td><td><code>PlayerFinished</code></td></tr><tr><td>Mengingat pilihan tiap pemain</td><td><code>GameSave.SetNumber</code>, <code>GameSave.SetText</code></td></tr></tbody></table></div>
+<div class="ringkas"><code>TuneCar</code> mendapat salinan setelan, hanya untuk pemain. Lawan dan berkas Anda tidak berubah. Buat perubahannya kecil, sekitar 5%, supaya tingkat Easy, Medium, dan Hard tetap pas.</div>
+<h3>Contoh: avatar yang memengaruhi balapan</h3>
+<p>Simpan sebagai <code>AvatarAddOn.cs</code>. Di Inspector, isi <b>Avatars</b> dengan model Anda dan <b>Extra Speed</b> dengan satu angka untuk masing-masing.</p>
+<figure><img src="../../assets/panduan/W_g_addon.jpg" width="1280" height="576" loading="lazy" alt="Halaman dari contoh itu. Tombolnya ada di halaman awal menu."><figcaption>Halaman dari contoh itu. Tombolnya ada di halaman awal menu.</figcaption></figure>
+<pre tabindex="0"><code>using BalapKit;
+using BalapKit.Menu;
+using UnityEngine;
+
+public class AvatarAddOn : AddOn
+{
+    public GameObject[] avatars;                       // your models, with their feet at 0,0,0
+    public Vector3 seat = new Vector3(0f, 1.2f, 0f);   // where it stands on the car
+    public float[] extraSpeed = { 0f, 0.03f };         // 0.03 = 3% faster; one per avatar
+
+    public override string MenuTitle =&gt; &quot;Avatar&quot;;
+
+    public override void BuildPage(RectTransform page)
+    {
+        for (int i = 0; i &lt; 2; i++)                    // a row for P1 and a row for P2
+        {
+            int player = i;
+            OptionRow.Create(page, &quot;P&quot; + (player + 1), 150 + i * 94, 800, avatars.Length,
+                GameSave.GetNumber(player, &quot;avatar&quot;), n =&gt; Lang.T(avatars[n].name),
+                n =&gt; GameSave.SetNumber(player, &quot;avatar&quot;, n));
+        }
+    }
+
+    // Affects the race: the car drives differently.
+    public override void TuneCar(int player, CarProfile profile) =&gt;
+        profile.topSpeed *= 1f + extraSpeed[Chosen(player)];
+
+    // Only looks: the avatar sits on the car.
+    public override void CarReady(int player, Car car)
+    {
+        var a = Instantiate(avatars[Chosen(player)], car.transform);
+        a.transform.localPosition = seat;
+        foreach (var c in a.GetComponentsInChildren&lt;Collider&gt;()) Destroy(c);
+    }
+
+    public override void PlayerFinished(int player, int place)
+    {
+        if (place == 1) GameSave.AddCoins(50);         // a prize of your own
+    }
+
+    int Chosen(int player) =&gt;
+        Mathf.Clamp(GameSave.GetNumber(player, &quot;avatar&quot;), 0, avatars.Length - 1);
+}</code></pre>
+<h3>Mengganti bagian kit</h3>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Bagian</th><th scope="col">Caranya</th></tr></thead><tbody><tr><td>Garasi</td><td>Matikan <b>Upgrades</b> di Menu Catalog lalu buat sendiri lewat add-on: halaman ditambah <code>TuneCar</code>.</td></tr><tr><td>Seluruh menu</td><td>Buat scene sendiri yang mengisi <code>RaceSettings</code> lalu memanggil <code>StartRace()</code>, seperti di bab berikutnya. Tulis jalur scene itu di <b>Menu Scene Path</b> di Menu Catalog, supaya selesai balapan kembali ke sana.</td></tr><tr><td>Tampilan menu</td><td>Warna dan bentuk semua halaman ada di satu berkas, <code>BalapKit/Menu/Runtime/MenuUI.cs</code>.</td></tr></tbody></table></div>
+</section>
+<section id="code"><h2>Untuk programmer</h2>
+<p>Bab ini boleh dilewati. Kode sumbernya diberi komentar bahasa Inggris dan Indonesia.</p>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Folder di Assets/BalapKit</th><th scope="col">Isi</th></tr></thead><tbody><tr><td>Core</td><td>mobil, fisika, sirkuit, aturan balapan, HUD</td></tr><tr><td>Core/Plugins</td><td>lawan komputer, berupa pustaka tertutup (BalapKit.AI.dll) tanpa kode sumber; setelannya bisa diubah di Inspector dan dari kode</td></tr><tr><td>Menu</td><td>menu, simpanan, petualangan, dua pemain, sentuh, suara</td></tr><tr><td>Wizard</td><td>alat Add Car dan New Circuit</td></tr><tr><td>Toon</td><td>tampilan kartun: shader dan pemandangan</td></tr><tr><td>Assets/MyGame</td><td>hasil buatan alat untuk Anda</td></tr></tbody></table></div>
+<h3>Memulai balapan dan mengikuti jalannya</h3>
+<pre tabindex="0"><code>using BalapKit;
+using BalapKit.Menu;
+using UnityEngine;
+
+public class MyRace : MonoBehaviour
+{
+    public MenuCatalog catalog;   // Assets/BalapKit/Menu/Data/MenuCatalog
+
+    public void Go()
+    {
+        RaceSettings.Catalog = catalog;
+        RaceSettings.Players = 1;
+        RaceSettings.Cars[0] = 2;        // place in the list Cars, 0 = first
+        RaceSettings.Circuit = 0;
+        RaceSettings.Laps = 3;
+        RaceSettings.Opponents = 5;
+        RaceSettings.Mode = AIMode.Hard;
+        RaceSettings.Physics = PhysicsMode.ArcadePro;
+        RaceSettings.StartRace();
+    }
+}
+
+// Its own file, MyPrize.cs. Put it on an object in a circuit scene.
+public class MyPrize : MonoBehaviour
+{
+    void Start() =&gt; RaceTracker.Instance.CarFinished += car =&gt;
+        Debug.Log(car.name + &quot; finished, best lap &quot; + car.BestLapTime);
+}</code></pre>
+<h3>Kelas yang berguna</h3>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Kelas</th><th scope="col">Untuk</th></tr></thead><tbody><tr><td>Car</td><td>kecepatan, <code>SetControls(gas, brake, steer)</code>, <code>Car.Active</code> berisi semua mobil</td></tr><tr><td>RaceTracker, RaceProgress</td><td>urutan, lap, waktu, event</td></tr><tr><td>CarProfile</td><td>kecepatan, cengkeraman, rem, dan setir mobil; aset di <code>BalapKit/Core/Profiles</code>. Balapan dari menu memakai kecepatan dan grip yang Anda atur di Add Car</td></tr><tr><td>GameSave</td><td>koin, upgrade tiap pemain, nama, rekor, dan nilai milik Anda sendiri</td></tr><tr><td>Lang</td><td><code>Lang.T("Back")</code> memberi teks dalam bahasa pemain</td></tr></tbody></table></div>
+<p>Model fisika lain, yang tersusun dari bagian yang bisa dinyalakan dan dimatikan, ada di <b>Tools &gt; BalapKit &gt; Advanced</b>. Menu tidak menawarkannya; pilih lewat <code>RaceSettings.Physics</code>.</p>
+</section>
+<section id="help"><h2>Masalah dan solusinya</h2>
+<div class="tabel" tabindex="0"><table><thead><tr><th scope="col">Masalah</th><th scope="col">Solusi</th></tr></thead><tbody><tr><td>Semuanya berwarna merah muda</td><td>Proyeknya tidak memakai URP. Isi Render Pipeline Asset (<a href="#install">Pemasangan</a>).</td></tr><tr><td>Error merah soal InputSystem atau Splines</td><td>Pasang keduanya di Package Manager.</td></tr><tr><td>Tombol keyboard tidak bereaksi</td><td>Klik dulu di jendela Game. Lalu periksa Active Input Handling (<a href="#install">Pemasangan</a>).</td></tr><tr><td>Balapan tidak mulai di game yang sudah jadi</td><td>Sirkuitnya tidak ikut di build. Pilih Prepare Build Scenes lalu build lagi.</td></tr><tr><td>Mobil saya jalan mundur atau menyamping</td><td>Tambahkan lagi dengan <b>Arah depan model</b> yang lain dan nama yang sama.</td></tr><tr><td>Rodanya tidak berputar</td><td>Rodanya menyatu dengan bodi. Pisahkan di Blender (Edit Mode, pilih roda, tekan P).</td></tr><tr><td>Tombol sentuh tidak muncul</td><td>Tombolnya muncul saat layar disentuh. Perangkat tanpa layar sentuh tidak punya. Lihat Kontrol &gt; Tombol di layar.</td></tr><tr><td>Keyboard di HP tidak terbaca</td><td>Tekan salah satu tombolnya. HP baru melaporkannya setelah itu.</td></tr></tbody></table></div>
+</section>
+<section id="licence"><h2>Lisensi</h2>
+<p>Mobil, pemandangan, font, dan suara di kit boleh dipakai di game komersial; pembuatnya tidak wajib disebut. Ada satu pengecualian:</p>
+<div class="ringkas">Bentuk keempat sirkuit berasal dari <b>OpenStreetMap</b> (ODbL). Biarkan tulisan "© OpenStreetMap contributors (ODbL)" di game Anda selama sirkuit itu dipakai. Tulisannya sudah ada di halaman Atur Balapan. Sirkuit buatan Anda sendiri tidak memerlukannya.</div>
+<p>Daftar lengkapnya ada di <code>Assets/BalapKit/Third-Party Notices.txt</code>.</p>
+</section></article></div>
+</main>
+<footer><div class="lebar">
+<span class="redup">© 2026 Ameenul Labs</span>
+<span><a href="../../balapkit/privasi/index.html">Privasi</a></span>
+<span id="kontak">Kontak: email segera hadir</span>
+</div></footer>
+</body>
+</html>
