@@ -1,0 +1,18 @@
+.main-game{margin:0;min-height:100dvh;background:#171d2b url(balapkit-balapan.jpg) center/cover fixed;color:#fff;overflow-x:hidden}
+[hidden]{display:none!important}
+#depan{box-sizing:border-box;position:relative;z-index:2;min-height:100dvh;max-width:560px;padding:40px max(28px,env(safe-area-inset-left));background:#171d2bf2;display:flex;flex-direction:column;justify-content:center;gap:14px}
+#depan h1,#depan p{margin:0;color:#fff}
+#depan h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.05}
+#mulai{align-self:flex-start;border:0;padding:16px 34px;font:inherit;font-size:1.25rem;font-weight:700;background:#ffcf33;color:#171d2b;cursor:pointer}
+#mulai:hover{background:#ffdb66}
+#mulai:focus-visible,#atas :focus-visible,#depan a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#maju{height:12px;background:#ffffff2e}
+#maju i{display:block;height:100%;width:0;background:#ffcf33}
+#depan .kecil{font-size:.92rem;color:#c6cee0}
+#depan .kecil a{color:#fff;margin-right:20px;display:inline-block;padding:8px 0}
+#unity-canvas{position:fixed;inset:0;width:100vw;height:100dvh;outline:0;background:#171d2b;touch-action:none}
+#atas{position:fixed;z-index:3;left:50%;top:0;transform:translateX(-50%);display:flex;opacity:.55}
+#atas:hover,#atas:focus-within{opacity:1}
+#atas a,#atas button{min-height:0;height:auto;margin:0;line-height:1.4;border:0;font:inherit;font-size:.8rem;padding:6px 14px;background:#171d2bcc;color:#fff;text-decoration:none;cursor:pointer}
+#putar{display:none}
+@media (orientation:portrait) and (pointer:coarse){.jalan #putar{display:block;position:fixed;z-index:4;left:0;right:0;bottom:0;margin:0;padding:14px;text-align:center;background:#ffcf33;color:#171d2b;font-weight:700}}
