@@ -14,5 +14,3 @@
 #atas{position:fixed;z-index:3;left:50%;top:0;transform:translateX(-50%);display:flex;opacity:.55}
 #atas:hover,#atas:focus-within{opacity:1}
 #atas a,#atas button{min-height:0;height:auto;margin:0;line-height:1.4;border:0;font:inherit;font-size:.8rem;padding:6px 14px;background:#171d2bcc;color:#fff;text-decoration:none;cursor:pointer}
-#putar{display:none}
-@media (orientation:portrait) and (pointer:coarse){.jalan #putar{display:block;position:fixed;z-index:4;left:0;right:0;bottom:0;margin:0;padding:14px;text-align:center;background:#ffcf33;color:#171d2b;font-weight:700}}

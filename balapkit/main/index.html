@@ -19,23 +19,23 @@
 <button id="mulai" type="button">Mulai main</button>
 <div id="maju" role="progressbar" aria-label="Memuat" aria-valuemin="0" aria-valuemax="100" hidden><i></i></div>
 <p id="pesan" role="status">Sekitar 36 MB, sebaiknya pakai Wi-Fi. Paling enak di laptop atau PC.</p>
-<p class="kecil">Panah atau WASD untuk nyetir. Tombolnya bisa dilihat di menu Kontrol.</p>
+<p class="kecil">Di PC pakai panah atau WASD, di HP dan tablet pakai tombol di layar.</p>
 <p class="kecil"><a href="../index.html">Kembali</a><a href="https://lynk.id/ameenullabs/yq14m494enx3">Beli template-nya</a><a href="../en/play/index.html" lang="en">English</a></p>
 <p class="kecil">Bentuk sirkuit: © OpenStreetMap contributors (ODbL)</p>
 </div>
 <canvas id="unity-canvas" tabindex="-1" hidden></canvas>
 <nav id="atas" hidden><a href="../index.html">Kembali</a><button id="penuh" type="button">Layar penuh</button></nav>
-<p id="putar">Putar HP kamu mendatar ya.</p>
 <script>
 (function(){
 var B='../../balapkit/main/Build/',$=function(i){return document.getElementById(i)},c=$('unity-canvas'),game;
+function alat(){var u=navigator.userAgent;return /iPhone|iPod|Android.*Mobile/i.test(u)?1.25:/iPad|Android/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?1.25:1.5}
 function gagal(){$('depan').hidden=false;c.hidden=true;$('maju').hidden=true;$('pesan').textContent='Gagal memuat game. Muat ulang halaman ini, atau coba Chrome terbaru di laptop.'}
 $('mulai').onclick=function(){
  this.hidden=true;$('maju').hidden=false;$('pesan').textContent='Memuat'+'...';
  var s=document.createElement('script');s.src=B+'BalapKit.loader.js';s.onerror=gagal;
  s.onload=function(){
   c.hidden=false;
-  createUnityInstance(c,{dataUrl:B+'BalapKit.data.unityweb',frameworkUrl:B+'BalapKit.framework.js.unityweb',codeUrl:B+'BalapKit.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:'Ameenul Labs',productName:'BalapKit',productVersion:'1.0',devicePixelRatio:Math.min(window.devicePixelRatio||1,1.5)},function(p){
+  createUnityInstance(c,{dataUrl:B+'BalapKit.data.unityweb',frameworkUrl:B+'BalapKit.framework.js.unityweb',codeUrl:B+'BalapKit.wasm.unityweb',streamingAssetsUrl:'StreamingAssets',companyName:'Ameenul Labs',productName:'BalapKit',productVersion:'1.0',devicePixelRatio:Math.min(window.devicePixelRatio||1,alat())},function(p){
    var n=Math.round(p*100);$('maju').firstChild.style.width=n+'%';$('maju').setAttribute('aria-valuenow',n);$('pesan').textContent='Memuat'+' '+n+'%'
   }).then(function(g){game=g;$('depan').hidden=true;$('atas').hidden=false;document.body.classList.add('jalan');c.focus()}).catch(gagal)
  };
